@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+airflow-venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+data/raw/
+data/processed/
+
+# Models
+models/*.pkl
+
+# Environment files
+.env
+*.env
+
+# OS files
+.DS_Store

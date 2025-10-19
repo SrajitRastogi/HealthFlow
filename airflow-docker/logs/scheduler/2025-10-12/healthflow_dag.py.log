@@ -1,0 +1,53 @@
+[2025-10-12T21:50:26.889+0000] {processor.py:161} INFO - Started process (PID=65) to work on /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:50:26.893+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/healthflow_dag.py for tasks to queue
+[2025-10-12T21:50:26.901+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:26.898+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:50:26.994+0000] {processor.py:840} INFO - DAG(s) 'healthflow_etl' retrieved from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:50:27.798+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:27.797+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:healthflow_etl
+[2025-10-12T21:50:27.813+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:27.813+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:healthflow_etl
+[2025-10-12T21:50:27.823+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:27.823+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:healthflow_etl
+[2025-10-12T21:50:27.824+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:27.824+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-12T21:50:27.845+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:27.845+0000] {dag.py:3118} INFO - Creating ORM DAG for healthflow_etl
+[2025-10-12T21:50:27.878+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:27.878+0000] {dag.py:3954} INFO - Setting next_dagrun for healthflow_etl to 2025-10-11 00:00:00+00:00, run_after=2025-10-12 00:00:00+00:00
+[2025-10-12T21:50:27.938+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/healthflow_dag.py took 1.073 seconds
+[2025-10-12T21:50:59.007+0000] {processor.py:161} INFO - Started process (PID=124) to work on /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:50:59.017+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/healthflow_dag.py for tasks to queue
+[2025-10-12T21:50:59.036+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:59.034+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:50:59.076+0000] {processor.py:840} INFO - DAG(s) 'healthflow_etl' retrieved from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:50:59.263+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:59.262+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-12T21:50:59.336+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:50:59.335+0000] {dag.py:3954} INFO - Setting next_dagrun for healthflow_etl to 2025-10-11 00:00:00+00:00, run_after=2025-10-12 00:00:00+00:00
+[2025-10-12T21:50:59.385+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/healthflow_dag.py took 0.448 seconds
+[2025-10-12T21:51:30.002+0000] {processor.py:161} INFO - Started process (PID=183) to work on /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:51:30.006+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/healthflow_dag.py for tasks to queue
+[2025-10-12T21:51:30.045+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:51:30.034+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:51:30.113+0000] {processor.py:840} INFO - DAG(s) 'healthflow_etl' retrieved from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:51:30.216+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:51:30.214+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-12T21:51:30.346+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:51:30.345+0000] {dag.py:3954} INFO - Setting next_dagrun for healthflow_etl to 2025-10-11 00:00:00+00:00, run_after=2025-10-12 00:00:00+00:00
+[2025-10-12T21:51:30.408+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/healthflow_dag.py took 0.445 seconds
+[2025-10-12T21:52:01.164+0000] {processor.py:161} INFO - Started process (PID=242) to work on /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:52:01.174+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/healthflow_dag.py for tasks to queue
+[2025-10-12T21:52:01.189+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:52:01.181+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:52:01.259+0000] {processor.py:840} INFO - DAG(s) 'healthflow_etl' retrieved from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:52:01.384+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:52:01.384+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-12T21:52:01.457+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:52:01.457+0000] {dag.py:3954} INFO - Setting next_dagrun for healthflow_etl to 2025-10-11 00:00:00+00:00, run_after=2025-10-12 00:00:00+00:00
+[2025-10-12T21:52:01.485+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/healthflow_dag.py took 0.397 seconds
+[2025-10-12T21:52:32.404+0000] {processor.py:161} INFO - Started process (PID=301) to work on /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:52:32.407+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/healthflow_dag.py for tasks to queue
+[2025-10-12T21:52:32.423+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:52:32.423+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:52:32.463+0000] {processor.py:840} INFO - DAG(s) 'healthflow_etl' retrieved from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:52:32.562+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:52:32.562+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-12T21:52:32.619+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:52:32.618+0000] {dag.py:3954} INFO - Setting next_dagrun for healthflow_etl to 2025-10-11 00:00:00+00:00, run_after=2025-10-12 00:00:00+00:00
+[2025-10-12T21:52:32.644+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/healthflow_dag.py took 0.277 seconds
+[2025-10-12T21:53:03.617+0000] {processor.py:161} INFO - Started process (PID=360) to work on /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:53:03.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/healthflow_dag.py for tasks to queue
+[2025-10-12T21:53:03.693+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:53:03.665+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:53:03.800+0000] {processor.py:840} INFO - DAG(s) 'healthflow_etl' retrieved from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:53:04.190+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:53:04.189+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-12T21:53:04.276+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:53:04.275+0000] {dag.py:3954} INFO - Setting next_dagrun for healthflow_etl to 2025-10-11 00:00:00+00:00, run_after=2025-10-12 00:00:00+00:00
+[2025-10-12T21:53:04.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/healthflow_dag.py took 0.896 seconds
+[2025-10-12T21:53:34.731+0000] {processor.py:161} INFO - Started process (PID=417) to work on /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:53:34.735+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/healthflow_dag.py for tasks to queue
+[2025-10-12T21:53:34.757+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:53:34.754+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:53:34.806+0000] {processor.py:840} INFO - DAG(s) 'healthflow_etl' retrieved from /opt/airflow/dags/healthflow_dag.py
+[2025-10-12T21:53:34.916+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:53:34.916+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-10-12T21:53:34.971+0000] {logging_mixin.py:188} INFO - [2025-10-12T21:53:34.971+0000] {dag.py:3954} INFO - Setting next_dagrun for healthflow_etl to 2025-10-11 00:00:00+00:00, run_after=2025-10-12 00:00:00+00:00
+[2025-10-12T21:53:34.996+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/healthflow_dag.py took 0.305 seconds
